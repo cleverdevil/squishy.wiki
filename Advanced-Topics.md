@@ -2,6 +2,50 @@
 
 This page covers advanced topics for Squishy power users and developers.
 
+## Metadata Sidecar Files
+
+For each successfully transcoded file, Squishy creates a JSON sidecar file with comprehensive metadata about the transcode. These files are stored alongside the transcoded media with the same name and an additional `.json` extension.
+
+### Sidecar File Content
+
+The sidecar file includes:
+
+```json
+{
+  "original_path": "/path/to/original/media.mkv",
+  "media_id": "a1b2c3d4e5f6",
+  "title": "Movie Title",
+  "year": 2023,
+  "type": "movie",
+  "poster_url": "https://example.com/poster.jpg",
+  "thumbnail_url": "https://example.com/thumbnail.jpg",
+  "preset_name": "720p-medium",
+  "completed_at": "2023-08-01T14:30:45.123456",
+  "output_size": "1.24 GB",
+  "duration": 7223.4
+}
+```
+
+For TV shows, additional fields are included:
+
+```json
+{
+  "show_id": "show123456",
+  "season_number": 2,
+  "episode_number": 5,
+  "show_title": "TV Show Name"
+}
+```
+
+### Using Sidecar Files
+
+These metadata files are mainly for Squishy to keep track of completed transcode
+jobs, but they can also provide an integration point for additional tools. It is
+important to note that Squishy has no database backing it. Instead, Squishy
+relies on your media server for a content catalog, sidecar files for job
+history, and a JSON config file for everything else.
+
+
 ## Manual Installation
 
 While Docker is the recommended installation method, you can install Squishy manually:

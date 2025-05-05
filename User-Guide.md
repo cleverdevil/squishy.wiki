@@ -6,18 +6,44 @@ This guide will walk you through using Squishy to transcode and manage your medi
 
 After [installing](./Installation) and [configuring](./Configuration) Squishy, you can access the web interface by navigating to `http://your-host:5101` in your browser.
 
+![Squishy Welcome Screen](images/welcome-screen.png)
+
 ## Onboarding Wizard
 
 When you first access Squishy, you'll be guided through an onboarding wizard to configure your setup:
 
 1. **Welcome**: Introduction to Squishy
+
+   ![Onboarding Welcome](images/onboarding-welcome.png)
+
 2. **Media Source**: Configure Jellyfin or Plex integration
+
+   ![Media Source Configuration](images/media-source-config.png)
+
 3. **Media Libraries**: Select which libraries to include
+
+   ![Library Selection](images/library-selection.png)
+
 4. **Path Configuration**: Set up paths for media and transcoded files
+
+   ![Path Configuration](images/path-config.png)
+
 5. **Library Scan**: Perform initial scan of your media library
+
+   ![Library Scan Step 1](images/library-scan-1.png)
+   ![Library Scan Step 2](images/library-scan-2.png)
+
 6. **Transcoding Presets**: Choose preset collections (Quality or Compatibility)
+
+   ![Preset Selection](images/preset-selection.png)
+
 7. **Hardware Acceleration**: Detect and configure hardware acceleration
+
+   ![Hardware Acceleration](images/hardware-accel.png)
+
 8. **Completion**: Finish setup and start using Squishy
+
+Congratulations, you've made it through the onboarding wizard!
 
 ### Media Source Configuration
 
@@ -53,15 +79,13 @@ Squishy will detect available hardware acceleration methods on your system. Curr
 
 ## Main Interface
 
-After completing the onboarding, you'll see the main interface with your media library:
-
-* **Home**: Browse your movie and TV show libraries
-* **Jobs**: View current and completed transcoding jobs
-* **Admin**: Access administrative functions (presets, settings)
+After completing the onboarding, you'll see the main interface with your media library.
 
 ### Browse Media Library
 
 The home page displays your media organized by type (Movies and TV Shows):
+
+![Media Library](images/media-library.png)
 
 * **Movies**: Browse your movie collection with poster art
 * **TV Shows**: Browse your TV series collection organized by show and season
@@ -71,13 +95,19 @@ The home page displays your media organized by type (Movies and TV Shows):
 
 Clicking on a media item shows its details:
 
+![Media Details](images/media-details.png)
+
 * **Title and Metadata**: Year, duration, and other information
 * **Available Versions**: List of existing transcoded versions
 * **Transcode Options**: Start a new transcode with different presets
 
+![Starting a Transcode](images/start-transcode.png)
+
 ### Transcoding Job Management
 
 The Jobs page shows:
+
+![Jobs Page](images/jobs-page.png)
 
 * **Active Jobs**: Currently running transcoding jobs with progress
 * **Pending Jobs**: Jobs waiting to be processed
@@ -89,9 +119,13 @@ You can:
 * **View Logs**: See detailed FFmpeg output for troubleshooting
 * **Delete Jobs**: Remove completed or failed jobs from the list
 
+![Job Actions](images/job-actions.png)
+
 ### Downloading Transcoded Media
 
 Once a transcode is complete, you can:
+
+![Download Options](images/download-options.png)
 
 * **Download**: Download the transcoded file directly to your device
 * **Stream**: Play the media in your browser
@@ -103,11 +137,22 @@ The download link can be used in any browser or media player app that supports d
 
 The Admin interface provides additional management options:
 
+![Admin Interface](images/admin-interface.png)
+
 ### Preset Management
 
 * **View Presets**: See all available transcoding presets
+
+  ![Preset List](images/preset-list.png)
+
 * **Add Preset**: Create custom presets with specific settings
+
+  ![Add Preset](images/add-preset.png)
+
 * **Edit Preset**: Modify existing preset configurations
+
+  ![Edit Preset](images/edit-preset.png)
+
 * **Delete Preset**: Remove unused presets
 
 ### Settings
