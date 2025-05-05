@@ -85,7 +85,7 @@ After completing the onboarding, you'll see the main interface with your media l
 
 The home page displays your media organized by type (Movies and TV Shows):
 
-![Media Library](images/media-library.png)
+![Media Library](images/main-interface.png)
 
 * **Movies**: Browse your movie collection with poster art
 * **TV Shows**: Browse your TV series collection organized by show and season
@@ -95,7 +95,7 @@ The home page displays your media organized by type (Movies and TV Shows):
 
 Clicking on a media item shows its details:
 
-![Media Details](images/media-details.png)
+![Media Details](images/media-detail.png)
 
 * **Title and Metadata**: Year, duration, and other information
 * **Available Versions**: List of existing transcoded versions
@@ -145,13 +145,9 @@ The Admin interface provides additional management options:
 
   ![Preset List](images/preset-list.png)
 
-* **Add Preset**: Create custom presets with specific settings
+* **Add/Edit Preset**: Create and edit custom presets with specific settings
 
   ![Add Preset](images/add-preset.png)
-
-* **Edit Preset**: Modify existing preset configurations
-
-  ![Edit Preset](images/edit-preset.png)
 
 * **Delete Preset**: Remove unused presets
 
